@@ -1,4 +1,4 @@
-## Daten
+## <a name="Daten"></a>Daten
 
 Daten wurden von folgenden Seiten heruntergeladen:
 
@@ -35,11 +35,9 @@ Nachdem Docker gestartet wurde, müssen folgende Befehle auf der Kommandozeile a
 
 #### Logstash
 
-Logstash läuft nicht in einem Docker-Container, sondern muss über diesen [Link](https://artifacts.elastic.co/downloads/logstash/logstash-6.2.2.zip)heruntergeladen werden.
+Logstash läuft nicht in einem Docker-Container, sondern kann [hier](https://artifacts.elastic.co/downloads/logstash/logstash-6.2.2.zip) heruntergeladen werden.
 
-#### Logstash
-
-Die Unfallstatistik- und Verkehrsdaten sind nach dem Herunterladen über die eingangs erwähnten Links in die entsprechenden Ordner \accidents bzw. \traffic zu verschieben. Anschließend können die Daten über die nachfolgenden Befehle in Elasticsearch eingefügt werden:
+Die Unfallstatistik- und Verkehrsdaten sind über die zuvor erwähnten [Links](#Daten) herunterzuladen und in die entsprechenden Ordner \accidents bzw. \traffic zu verschieben. Anschließend können die Daten über die nachfolgenden Befehle in Elasticsearch eingefügt werden:
 
 - `<Pfad zum Ordner>\logstash-6.2.2\logstash-6.2.2\bin\logstash -f <Pfad zum Ordner>\accidents\uk_accidents.conf`
 
