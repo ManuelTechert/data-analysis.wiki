@@ -12,15 +12,15 @@ Aus diesem Grund müssen folgende Zeilen in den Config Files durch den lokalen P
 
 - uk_accidents.conf:
 
-		Zeile 3:     path => "<Pfad zum Ordner>/accidents/Accidents0515.csv"
+	- Zeile 3:     path => "<Pfad zum Ordner>/accidents/Accidents0515.csv"
 
-		Zeile 62:    template => "<Pfad zum Ordner>/accidents/elasticsearch_template_accidents.json"
+	- Zeile 62:    template => "<Pfad zum Ordner>/accidents/elasticsearch_template_accidents.json"
 
 - uk_traffic.conf:
 
-		Zeile 3:     path => "<Pfad zum Ordner>/traffic/Raw-count-data-major-roads.csv"
+	- Zeile 3:     path => "<Pfad zum Ordner>/traffic/Raw-count-data-major-roads.csv"
 
-		Zeile 60:    template => "<Pfad zum Ordner>/traffic/elasticsearch_template_traffic.json"
+	- Zeile 60:    template => "<Pfad zum Ordner>/traffic/elasticsearch_template_traffic.json"
 
 ## Installation
 
