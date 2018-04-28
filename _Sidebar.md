@@ -1,5 +1,4 @@
 * [Home](https://github.com/ManuelTechert/data-analysis/wiki)
-
 * [Thema](https://github.com/ManuelTechert/data-analysis/wiki/Thema-des-Projekts)
 * [Installation](https://github.com/ManuelTechert/data-analysis/wiki/Initiales-Setup)
 * [Probleme](https://github.com/ManuelTechert/data-analysis/wiki/Probleme)
