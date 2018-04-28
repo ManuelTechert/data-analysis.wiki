@@ -5,4 +5,5 @@
     * [Datentyp 'date'](https://github.com/ManuelTechert/data-analysis/wiki/Probleme:-Datentyp-'date')
     * [Datentyp 'geopoint'](https://github.com/ManuelTechert/data-analysis/wiki/Probleme:-Datentyp-'geopoint')
     * [Zwei Indexe](https://github.com/ManuelTechert/data-analysis/wiki/Probleme:-Zwei-Indexe)
+  * [Fazit](https://github.com/ManuelTechert/data-analysis/wiki/Fazit)
 
