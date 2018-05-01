@@ -4,7 +4,7 @@ Um mit Kibana Heatmaps zu erzeugen, die auf einer Landkarte anzeigen sollen, wo 
 
 ### Lösung:
 
-Es wurde eine zusätzliche Konstruktion erstellt, die ein neues Feld erstellt. Die Werte von Longitude und Latitude wurden dann in zwei Subfelder des neuen Feld eingefügt. Danach wurde diese Konstruktion in den Geo_Point Typ konvertiert.
+Es wurde eine zusätzliche Konstruktion erstellt, die ein neues Felds erstellt. Die Werte von Longitude und Latitude wurden dann in zwei Subfelder des neuen Feld eingefügt. Danach wurde diese Konstruktion in den Geo_Point Typ konvertiert.
 
 `mutate {`
 
