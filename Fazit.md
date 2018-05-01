@@ -1,6 +1,6 @@
 ## Fazit
 
-Es ist ein Rückgang des Verkehrsaufkommens und der Unfälle zu erkennen. Allerdings fällt die Anzahl der Unfälle im Verhältnis zum Verkehrsaufkommen nicht signifikant stärker. Somit ist entgegen der Annahme, kein zusätzlicher Rückgang der Unfälle durch Assistenzsysteme wie zum Beispiel Rückfahrkamera oder Spurhalteassistent zu erkennen. Allerding hat sich bei der Auswertung eine andere Auffälligkeit gezeigt. In den Jahren 2009 und 2010 ist das Verkehrsaufkommen außergewöhnlich hoch. 
+Es ist ein Rückgang des Verkehrsaufkommens und der Unfälle zu erkennen. Allerdings fällt die Anzahl der Unfälle im Verhältnis zum Verkehrsaufkommen nicht signifikant stärker. Somit ist entgegen der Annahme, kein zusätzlicher Rückgang der Unfälle durch Assistenzsysteme wie zum Beispiel Rückfahrkamera oder Spurhalteassistent zu erkennen. Allerdings hat sich bei der Auswertung eine andere Auffälligkeit gezeigt. In den Jahren 2009 und 2010 ist das Verkehrsaufkommen außergewöhnlich hoch. 
 
 ## Reflexion - Negatives
 
