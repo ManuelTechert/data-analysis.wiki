@@ -1,10 +1,12 @@
 ## Probleme
 
-1. Das Konvertieren von Längen- und Breitenkoordinaten aus Float-Werten in den Geo_Point Datentyp.
- [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem:-Datentyp-'geopoint')
+Im Laufe des Projekts sind mehrere kleiner Probleme aufgetreten, die sofort gelöst wurden. Jedoch gab es auch folgende drei größeren Probleme:
 
-2. Das Konvertieren von Strings in den Date Typ.
- [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem:-Datentyp-'date')
+1. Das Konvertieren von Längen- und Breitenkoordinaten aus Float-Werten in den 'Geo_Point' Datentyp.
+ [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem---Datentyp-geopoint)
 
-3. Das Datum war in zwei Verschiedenen Indexen vorhanden, sollte aber für eine gemeinsame Auswertung verwendet werden.
- [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem:-Zwei-Indexe)
+2. Das Konvertieren von Strings in den 'Date' Typ.
+ [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem---Datentyp-date)
+
+3. Das Verwenden des Datum aus zwei Verschiedenen Indexen für eine gemeinsame Auswertung.
+ [Lösung](https://github.com/ManuelTechert/data-analysis/wiki/Problem---Zwei-Indexe)
